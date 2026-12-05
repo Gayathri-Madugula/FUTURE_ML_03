@@ -1,0 +1,39 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Python log files
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code temporary settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Raw resume dataset and personal information
+data/Resume/
+data/data/
+
+# Generated candidate-level results
+data/ranked_candidates.csv
+
+# Temporary model files
+*.tmp.pkl
